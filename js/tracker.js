@@ -43,6 +43,19 @@ export function initTracker(doc) {
   doc.querySelectorAll('section[data-reqs]').forEach(s => io.observe(s));
   update();
   const tracker = doc.getElementById('tracker');
+  // Presenter mode: pick the roomiest spacing that still fits the whole list on this screen.
+  if (doc.documentElement.classList.contains('present')) {
+    const STEPS = [[14, 8], [14, 7], [13.5, 7], [13.5, 6], [13, 6], [13, 5], [13, 4], [12.5, 4], [12.5, 3], [12, 3], [12, 2], [11.5, 2], [11.5, 1]];
+    const fit = () => {
+      for (const [f, pad] of STEPS) {
+        tracker.style.setProperty('--tf', f + 'px'); tracker.style.setProperty('--tp', pad + 'px');
+        if (tracker.scrollHeight <= tracker.clientHeight + 1) return;
+      }
+    };
+    fit();
+    doc.defaultView.addEventListener('resize', fit);
+    if (doc.fonts) doc.fonts.ready.then(fit);
+  }
   const toggle = doc.getElementById('tracker-toggle');
   if (toggle) toggle.addEventListener('click', () => {
     const open = !tracker.classList.contains('open');
