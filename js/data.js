@@ -25,13 +25,14 @@ export const REQUIREMENTS = [
 export const ACTS = [
   {
     id: 'act0', kicker: 'Opening', title: 'A campaign from a one-line brief',
-    summary: 'A marketer types a brief. An AI agent proposes the audience, channels and content, and the marketer approves it.',
+    summary: 'A marketer writes one line. An AI agent builds the campaign plan, an AI content agent writes the email, and the marketer approves it.',
     steps: [
-      'Brief: "Launch areb smart locks to Riyadh homeowners who bought door hardware in the last 6 months. WhatsApp first, Arabic."',
-      'The agent builds the segment from your existing customer data and suggests channels and timing.',
-      'It drafts the Arabic WhatsApp message and email. The marketer reviews, edits and approves.',
+      'Instruction: "Launch areb smart locks to Riyadh homeowners who bought door hardware in the last 6 months. Goal: 600 email clicks."',
+      'The agent builds the plan (goal, budget, timing, channel) on an audience already in the platform: 259 Riyadh door-hardware buyers.',
+      'The content agent writes the launch email on the Masdar brand, then translates it into Arabic.',
+      'Two email variants are tested against each other, and sends shift to the winner. The marketer reviews and approves.',
     ],
-    wows: ['Agentic campaign creation'],
+    wows: ['Agentic campaign creation', 'AI-written, on-brand email in English and Arabic'],
     reqs: ['M4', 'M2', 'E4'],
   },
   {

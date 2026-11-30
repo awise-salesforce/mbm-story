@@ -6,11 +6,11 @@ const phone = inner => `<div class="phone"><div class="phone-bar"><span class="w
 export const SCENES = {
   act0: () => `
     <div class="frame agent">
-      <div class="frame-bar"><span></span><span></span><span></span><b>Marketing agent</b></div>
-      ${R(0, `<div class="bubble me">Launch areb smart locks to Riyadh homeowners who bought door hardware in the last 6 months. WhatsApp first, Arabic.</div>`)}
-      ${R(500, `<div class="bubble ai"><b>Audience</b> 4,820 Riyadh homeowners <small>(illustrative)</small> · door hardware buyers<br><b>Channels</b> WhatsApp → email if no reply in 48h<br><b>Timing</b> Thursday 7pm</div>`)}
-      ${R(1000, `<div class="bubble ai preview"><span class="pv-label">Draft message <span class="lang-tag">Sent in Arabic</span></span><p>Exclusive for Masdar customers in Riyadh: areb smart locks for your home. Order now and collect from your nearest branch.</p></div>`)}
-      ${R(1500, `<div class="actions"><button tabindex="-1">Edit</button><button tabindex="-1" class="primary">Approve & launch</button></div>`)}
+      <div class="frame-bar"><span></span><span></span><span></span><b>Campaign agent</b></div>
+      ${R(0, `<div class="bubble me">Launch areb smart locks to Riyadh homeowners who bought door hardware in the last 6 months. Goal: 600 email clicks.</div>`)}
+      ${R(500, `<div class="bubble ai"><b>Audience</b> 259 Riyadh door-hardware buyers<br><b>Channel</b> Email · two variants, A/B tested<br><b>Dates</b> 14 Dec – 14 Jan · <b>Budget</b> SAR 20,000</div>`)}
+      ${R(1000, `<div class="bubble ai preview"><span class="pv-label">Draft email <span class="lang-tag">English + Arabic</span></span><p><b>Upgrade the door you already trust.</b> areb smart locks for your home, collect from your nearest Masdar branch.</p></div>`)}
+      ${R(1500, `<div class="actions"><button tabindex="-1">Edit</button><button tabindex="-1" class="primary">Send for approval</button></div>`)}
     </div>`,
 
   act1: () => `
