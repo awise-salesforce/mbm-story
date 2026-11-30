@@ -64,11 +64,11 @@ export const ACTS = [
   },
   {
     id: 'act3', kicker: 'The connected moment', title: 'Faisal is Al-Bina’s site manager',
-    summary: 'One profile knows he is both a homeowner and a trade contact, which separate tools cannot do.',
+    summary: 'One profile, two relationships: he is both a homeowner and a trade contact, which separate tools cannot see.',
     steps: [
       'His mobile number links the two: the same number he uses on WhatsApp and gave at the exhibition stand.',
       'Marketing doesn’t send him homeowner promotions in the middle of a live trade deal.',
-      'His sales rep sees his personal purchases, which gives the conversation context.',
+      'Sales works the Al-Bina relationship; what reps can see of the personal side is your choice, set by role and consent.',
     ],
     wows: ['One profile across web, WhatsApp and sales', 'Customer insights on the sales record', 'Smart suppression during a trade deal'],
     reqs: ['E1'],

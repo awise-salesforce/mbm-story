@@ -49,7 +49,7 @@ export const SCENES = {
     <div class="merge">
       ${R(0, `<div class="pcard left"><b>Faisal</b><small>Homeowner · masdaronline.com</small><ul><li>Smart lock</li><li>Video intercom</li></ul></div>`)}
       ${R(0, `<div class="pcard right"><b>F. Al-…, Site manager</b><small>Al-Bina Contracting · Sales Cloud</small><ul><li>Steel quotation</li><li>Open opportunity</li></ul></div>`)}
-      ${R(900, `<div class="pcard unified"><b>One profile</b><small>Homeowner + site manager · matched on mobile number</small><ul><li>Suppress homeowner promos during the trade deal</li><li>Rep sees his personal purchases</li></ul></div>`)}
+      ${R(900, `<div class="pcard unified"><b>One profile</b><small>Homeowner + site manager · matched on mobile number</small><ul><li>No homeowner promos during the trade deal</li><li>Work and personal views kept separate</li></ul></div>`)}
     </div>`,
 
   act4: () => `
