@@ -18,8 +18,8 @@ export const REQUIREMENTS = [
   { id: 'M6', group: 'Marketing', text: 'Google Analytics, Google Ads, WordPress', label: 'Salesforce' },
   { id: 'X1', group: 'Additional requirements', text: 'SEO', label: 'Partner' },
   { id: 'X2', group: 'Additional requirements', text: 'AEO (AI engine optimisation)', label: 'Salesforce' },
-  { id: 'X3', group: 'Additional requirements', text: 'WordPress / website management', label: 'To discuss' },
   { id: 'X4', group: 'Additional requirements', text: 'Exhibition lead capture & routing', label: 'Salesforce' },
+  { id: 'X3', group: 'Follow-up', text: 'WordPress / website management', label: 'To discuss', uncounted: true },
 ];
 
 export const ACTS = [

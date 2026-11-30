@@ -1,9 +1,9 @@
 // Ticks requirements as the sections that cover them scroll into view. Ticks are one-way; the current act stays highlighted.
 export function initTracker(doc) {
-  const total = doc.querySelectorAll('#tracker li[data-req]').length;
+  const total = doc.querySelectorAll('#tracker li[data-req]:not(.uncounted)').length;
   const count = doc.getElementById('tracker-count');
   const update = () => {
-    count.textContent = `${doc.querySelectorAll('#tracker li.ticked').length} of ${total} covered`;
+    count.textContent = `${doc.querySelectorAll('#tracker li.ticked:not(.uncounted)').length} of ${total} covered`;
   };
   // The act in the middle of the screen is "current": its requirements stay
   // highlighted until the next act takes over. Ticks are one-way.
@@ -17,6 +17,14 @@ export function initTracker(doc) {
       if (li) li.classList.add('ticked', 'current');
     }
     update();
+    // If the panel still has to scroll (small screens), bring the current items into view.
+    const first = doc.querySelector('#tracker li.current');
+    const box = doc.getElementById('tracker');
+    if (first && box.scrollHeight > box.clientHeight) {
+      const last = [...doc.querySelectorAll('#tracker li.current')].pop();
+      const top = first.offsetTop - box.offsetTop - 40, bottom = last.offsetTop + last.offsetHeight - box.offsetTop;
+      box.scrollTo({ top: Math.max(0, Math.min(top, bottom - box.clientHeight + 16)), behavior: 'smooth' });
+    }
   };
   // An act becomes current when it occupies the middle band of the screen for DWELL ms.
   // The band is viewport-based, so tall acts on phones still count, and

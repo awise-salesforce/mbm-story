@@ -10,11 +10,11 @@ export const slug = s => s.toLowerCase().replace(/\s+/g, '-');
 
 export function renderTracker(doc) {
   const box = doc.getElementById('tracker-list');
-  for (const group of ['Ecommerce', 'Marketing', 'Additional requirements']) {
+  for (const group of ['Ecommerce', 'Marketing', 'Additional requirements', 'Follow-up']) {
     box.append(el(doc, 'h3', {}, group));
     const ul = el(doc, 'ul');
     for (const r of REQUIREMENTS.filter(r => r.group === group)) {
-      const li = el(doc, 'li', { 'data-req': r.id, class: `label-${slug(r.label)}` });
+      const li = el(doc, 'li', { 'data-req': r.id, class: `label-${slug(r.label)}${r.uncounted ? ' uncounted' : ''}` });
       li.innerHTML = `<span class="tick" aria-hidden="true"></span><span class="rtext">${r.text}</span><span class="label">${r.label}</span>`;
       ul.append(li);
     }
