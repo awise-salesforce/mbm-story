@@ -215,3 +215,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px
 #copy-box { width: 100%; font: inherit; font-size: 13px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
 .lang-tag { display: inline-block; margin-left: 6px; font-size: 10px; font-weight: 600; letter-spacing: .3px; text-transform: none; background: rgba(255,255,255,.9); color: var(--ok); border: 1px solid #c9ecd7; border-radius: 6px; padding: 1px 6px; vertical-align: middle; }
 .partner-tile { background: #fffaf2; border: 1px dashed #e7c48a; box-shadow: none; }
+
+/* Presenter mode (?present): hide the review/voting UI */
+.present .vote-slot, .present #summary, .present #hero .how, .present #extras .lead { display: none !important; }
+.present #extras .kicker { color: var(--muted); }
