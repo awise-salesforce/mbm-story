@@ -36,13 +36,13 @@ export const SCENES = {
       ${R(1200, `<div class="frame sdr"><div class="frame-bar"><span></span><span></span><span></span><b>Business Customers</b></div>
         <div class="bubble ai">Welcome back, Al-Bina team. Here’s how bulk pricing and a credit account would work for your Riyadh projects.</div>
         <div class="slide">Bulk pricing · Credit limits · One-click reorder</div>
-        <div class="bubble ai">Shall I book 20 minutes with your Masdar rep on Sunday?</div></div>`)}
-      ${R(1600, `<div class="funnel" aria-label="Illustrative dashboard">
-        <p class="cap">Exhibition ROI <small>(illustrative)</small></p>
-        <div class="bar" style="--w:100%"><span>Stand scans</span><b>412</b></div>
-        <div class="bar" style="--w:66%"><span>Leads</span><b>268</b></div>
-        <div class="bar" style="--w:28%"><span>Opportunities</span><b>41</b></div>
-        <div class="bar won" style="--w:14%"><span>Won</span><b>SAR 1.2M</b></div></div>`)}
+        <div class="bubble ai">Got it: steel mesh, timber formwork and fasteners for two sites. Shall I book you with Khalid to go through the quotation?</div></div>`)}
+      ${R(1600, `<div class="funnel" aria-label="Campaign results (demo data)">
+        <p class="cap">Big 5 campaign <small>(demo data)</small></p>
+        <div class="bar" style="--w:100%"><span>Leads</span><b>35</b></div>
+        <div class="bar" style="--w:26%"><span>Opportunities</span><b>9</b></div>
+        <div class="bar" style="--w:60%"><span>Pipeline influenced</span><b>SAR 2.7M</b></div>
+        <div class="bar won" style="--w:27%"><span>Won · 8.3× stand cost</span><b>SAR 1.2M</b></div></div>`)}
     </div>`,
 
   act3: () => `
